@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 190" role="img" aria-labelledby="title desc">
+  <title id="title">GRÜNS</title>
+  <desc id="desc">GRÜNS Wortmarke in Weiß und Grün für dunkle Hintergründe</desc>
+  <g fill="#59c3b3">
+    <path d="M224 53c-7-24-27-39-53-38 4 25 24 40 53 38Z"/>
+    <path d="M232 52c5-26 23-44 50-47-1 27-18 45-50 47Z"/>
+    <path d="M225 57h8v20h-8z"/>
+    <path d="M228 43c2 0 4 2 4 4v12h-8V47c0-2 2-4 4-4Z"/>
+    <rect x="214" y="68" width="13" height="12" rx="1"/>
+    <rect x="232" y="68" width="13" height="12" rx="1"/>
+  </g>
+  <text x="10" y="170" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="900" letter-spacing="-7">GR</text>
+  <text x="179" y="170" fill="#59c3b3" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="900" letter-spacing="-7">U</text>
+  <text x="258" y="170" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="900" letter-spacing="-7">NS</text>
+</svg>

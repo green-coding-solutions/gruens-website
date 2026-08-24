@@ -1,2 +1,17 @@
-# gruens-website
-The website for the GRÜNS project
+# GRÜNS Website
+
+Zweisprachige statische Projektwebsite für **GRÜNS – Gemeinsame Richtlinien zur Überprüfung der ökologischen Nachhaltigkeit von Software**.
+
+## Lokal ansehen
+
+Die Seite hat keine Build-Abhängigkeiten. `index.html` kann direkt geöffnet oder über einen beliebigen statischen Webserver ausgeliefert werden.
+
+## Docker
+
+```bash
+docker compose up --build
+```
+
+Danach ist die Website unter [http://localhost:8080](http://localhost:8080) erreichbar. Der Healthcheck steht unter `/healthz` bereit.
+
+Für eine Veröffentlichung unter einem Pfad der Domain `green-coding.io` werden ausschließlich relative Asset-Pfade verwendet.
