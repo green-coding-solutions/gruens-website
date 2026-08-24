@@ -9,7 +9,7 @@ Die Seite hat keine Build-Abhängigkeiten. `index.html` kann direkt geöffnet od
 ## Docker
 
 ```bash
-docker compose up --build
+docker compose -f docker-compose.yml -f docker-compose.local.yml up --build
 ```
 
 Danach ist die Website unter [http://localhost:8080](http://localhost:8080) erreichbar. Der Healthcheck steht unter `/healthz` bereit.
