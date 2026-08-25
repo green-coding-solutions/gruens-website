@@ -42,7 +42,7 @@ const translations = {
       gcsCopy: "Bringt Expertise in Software-Energiemessung, Open-Source-Werkzeugen und nachhaltiger Softwareentwicklung ein.", giCopy: "Verbindet das Projekt mit Fachcommunity, Stakeholdern sowie nationalen und internationalen Normungsprozessen.", htwName: "Hochschule für Technik und Wirtschaft Berlin", htwCopy: "Sichert die wissenschaftliche Fundierung, Messbarkeit und Reproduzierbarkeit der entwickelten Ansätze."
     },
     cta: { kicker: "Offen für Perspektiven", title: "Nachhaltige Software entsteht im Austausch.", copy: "Sie arbeiten an Messmethoden, entwickeln Software, beschaffen digitale Produkte oder gestalten Standards? Wir freuen uns über den Dialog mit Forschung, Wirtschaft, öffentlicher Hand und Zivilgesellschaft.", button: "Projektteam kontaktieren" },
-    references: { label: "Kontext & Grundlagen", iso: "ISO Open Consultation", study: "Studie: Green Coding als Standard" },
+    references: { label: "Kontext & Grundlagen", iso: "ISO Open Consultation", study: "Studie: Green Coding als Standard", gmtUrl: "https://www.green-coding.io/de/products/green-metrics-tool/" },
     footer: { tagline: "Gemeinsame Richtlinien zur Überprüfung der ökologischen Nachhaltigkeit von Software.", contact: "Projektkontakt", imprint: "Impressum", privacy: "Datenschutz", note: "Ein Projekt im Rahmen der Förderrichtlinie WIPANO 2024–2027." }
   },
   en: {
@@ -54,7 +54,7 @@ const translations = {
     nav: { project: "Project", approach: "Approach", roadmap: "Roadmap", consortium: "Consortium", contact: "Contact" },
     hero: {
       eyebrow: "Research and standardisation project · 2025–2027",
-      title1: "A shared benchmark for",
+      title1: "Shared benchmark for",
       title2: "sustainable software.",
       intro: "GRÜNS connects research, software practice and standardisation. The goal is to measure environmental impacts reliably, assess them clearly and translate them into an internationally compatible standard.",
       cta: "Explore the project", contact: "Start a conversation", graphicLabel: "Illustration of a software sustainability score",
@@ -88,7 +88,7 @@ const translations = {
       gcsCopy: "Contributes expertise in software energy measurement, open-source tools and sustainable software development.", giCopy: "Connects the project with the professional community, stakeholders and national and international standards processes.", htwName: "HTW Berlin — University of Applied Sciences", htwCopy: "Ensures the scientific foundation, measurability and reproducibility of the approaches developed."
     },
     cta: { kicker: "Open to perspectives", title: "Sustainable software grows through exchange.", copy: "Do you work on measurement methods, develop software, procure digital products or shape standards? We welcome dialogue with research, industry, the public sector and civil society.", button: "Contact the project team" },
-    references: { label: "Context & foundations", iso: "ISO Open Consultation", study: "Study: Green Coding as a standard" },
+    references: { label: "Context & foundations", iso: "ISO Open Consultation", study: "Study: Green Coding as a standard", gmtUrl: "https://www.green-coding.io/products/green-metrics-tool/" },
     footer: { tagline: "Joint guidelines for assessing the environmental sustainability of software.", contact: "Project contact", imprint: "Legal notice", privacy: "Privacy", note: "A project within the WIPANO 2024–2027 funding framework." }
   }
 };
@@ -106,6 +106,11 @@ function setLanguage(language) {
   document.querySelectorAll("[data-i18n]").forEach((element) => {
     const value = getValue(content, element.dataset.i18n);
     if (value) element.textContent = value;
+  });
+
+  document.querySelectorAll("[data-i18n-href]").forEach((element) => {
+    const value = getValue(content, element.dataset.i18nHref);
+    if (value) element.setAttribute("href", value);
   });
 
   document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {

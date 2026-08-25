@@ -14,4 +14,4 @@ docker compose -f docker-compose.yml -f docker-compose.local.yml up --build
 
 Danach ist die Website unter [http://localhost:8080](http://localhost:8080) erreichbar. Der Healthcheck steht unter `/healthz` bereit.
 
-Für eine Veröffentlichung unter einem Pfad der Domain `green-coding.io` werden ausschließlich relative Asset-Pfade verwendet.
+Die Seite wird unter `https://sustainability.green-coding.io` veröffentlicht. Für Assets werden ausschließlich relative Pfade verwendet, damit die Seite auch unter einem Unterpfad ausgeliefert werden kann.
